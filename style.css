@@ -1,0 +1,133 @@
+body{
+    background-color: darkred;
+}
+
+.topo{
+    color: white;
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 60px;
+    margin-top: 250px;
+
+    
+}
+
+h2{
+    color: white;
+    text-align: center;
+}
+
+.dia{
+    color: white;
+    text-align: center;
+    margin-top: 3%;
+    
+}
+
+.setinha {
+    margin-top: 10px; 
+    left: 50%;
+    font-size: 32px;
+    text-align: center;
+    color: white;
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(10px);
+    }
+}
+
+.setinha {
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.setinha.hide {
+    opacity: 0;
+    visibility: hidden;
+    animation: none;
+}
+
+
+.arraste{
+    font-size: 15px;
+    margin-top: -18px;
+}
+
+.oitava{
+    color: white;
+    text-align: center;
+    font-size: 50px;
+    margin-top: 100px;
+    
+}
+
+.imagem{
+    display: flex;
+    height: 400px;
+    gap: 40px;
+    justify-content: center
+}
+
+img{
+    border: 10px solid white;
+    border-radius: 20px;
+}
+.textinho{
+    text-align: center;
+    color: white;
+    margin-bottom: 300px;
+}
+
+.textinho {
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.textinho::after {
+    content: "";
+    display: block;
+    width: 50%;
+    height: 3px;
+    margin: 100px auto 0;
+    background: linear-gradient(to right, transparent, white, transparent);
+}
+
+.luiza{
+    text-align: center;
+    color: white;
+    margin-bottom: 50px;
+}
+.luizaa{
+    text-align: center;
+    color: white;
+    margin-bottom: 100px;
+}
+
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+
+
+
+
+
+
+
